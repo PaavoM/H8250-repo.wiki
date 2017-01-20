@@ -14,7 +14,7 @@ Tämä on harjoitustyön etusivu
 
 * Slack: paavo / Github: PaavoM
 * Versionumero 0.1.0
-* [Linkki vaatimusmäärittelyyn]()
+* [Linkki vaatimusmäärittelyyn](vaatismusmaarittely)
 
 
 
