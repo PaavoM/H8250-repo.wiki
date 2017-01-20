@@ -4,7 +4,7 @@ Tämä on harjoitustyön etusivu
 
 
 
-# XXXX-palvelun vaatimusmäärittely
+# Oppari-Systems
 
 
 ![](https://media.licdn.com/mpr/mpr/shrinknp_200_200/AAEAAQAAAAAAAAaMAAAAJDAxZjEwYTdjLTc5YmItNDhjNS04ZjdiLWIxMGEzOWM1NzJhZg.jpg)
@@ -12,7 +12,7 @@ Tämä on harjoitustyön etusivu
 
 ### Tiedot
 
-* Slack: paav / Github: PaavoM
+* Slack: paavo / Github: PaavoM
 * Versionumero 0.1.0
 * [Linkki vaatimusmäärittelyyn]()
 
