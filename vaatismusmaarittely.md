@@ -39,7 +39,7 @@ Paavo Manninen
 
 ## Sidosryhmäkuva (Stakeholder map)
 
-![](https://i.imgur.com/42bNWNM.png)
+![](https://i.imgur.com/AMCkmG5.png)
 
 ## Asiakaspolku (Customer Journey)
 
