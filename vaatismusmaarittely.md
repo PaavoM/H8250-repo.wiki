@@ -43,7 +43,7 @@ Paavo Manninen
 
 ## Asiakaspolku (Customer Journey)
 
-![](https://i.imgur.com/q63o8wL.png)
+![](https://i.imgur.com/GKeioVb.png)
 
 ## Tuotteen yleisiä vaatimuksia ja rajoituksia (General Requirements and restrictions)
 
