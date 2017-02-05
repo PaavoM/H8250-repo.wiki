@@ -35,7 +35,7 @@ Opiskelija aka asiakas on kovalla työllä yhdessä ohjaajien ja opinnäytetyön
 
 ## Sidosryhmät (Stakeholders) ja profiilikuvaukset (Profile descriptions)
 
-[profiilikuvaukset](#profiilit)
+[profiilikuvaukset](profiilit)
 
 ## Sidosryhmäkuva (Stakeholder map)
 
