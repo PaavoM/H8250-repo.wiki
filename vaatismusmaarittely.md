@@ -5,7 +5,7 @@
 
 * [Asiakastarina](https://github.com/PaavoM/H8250-repo/wiki/vaatismusmaarittely#asiakastarina)
 * [Sidosryhmät ja profiilikuvaukset](https://github.com/PaavoM/H8250-repo/wiki/vaatismusmaarittely#sidosryhm%C3%A4t-stakeholders-ja-profiilikuvaukset-profile-descriptions)
-* [Sidosryhmäkuva]()
+* [Sidosryhmäkuva](https://github.com/PaavoM/H8250-repo/wiki/vaatismusmaarittely#sidosryhm%C3%A4kuva-stakeholder-map)
 * [Asiakaspolku](https://github.com/PaavoM/H8250-repo/wiki/vaatismusmaarittely#asiakaspolku-customer-journey)
 * [Yleinen käyttötapaus](https://github.com/PaavoM/H8250-repo/wiki/vaatismusmaarittely#tuotteen-yleisi%C3%A4-vaatimuksia-ja-rajoituksia-general-requirements-and-restrictions)
 * [Yleiset toiminnalliset vaatimukset]()
@@ -35,6 +35,7 @@ Opiskelija aka asiakas on kovalla työllä yhdessä ohjaajien ja opinnäytetyön
 
 ## Sidosryhmät (Stakeholders) ja profiilikuvaukset (Profile descriptions)
 
+[profiilikuvaukset](#profiilit)
 
 ## Sidosryhmäkuva (Stakeholder map)
 
