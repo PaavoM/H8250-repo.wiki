@@ -37,7 +37,9 @@ Opiskelija aka asiakas on kovalla työllä yhdessä ohjaajien ja opinnäytetyön
 
 ![](https://i.imgur.com/AMCkmG5.png)
 
-[profiilikuvaukset](profiilit)
+###Profiilikuvauset
+Järjestelmää tulee käyttämään erilaisia ihmisiä. Sovelluksen monenlaiseen käyttöön on hyvä varautua
+määrittelemällä muutaha [profiilikuvaus.](profiilit)
 ## Asiakaspolku (Customer Journey)
 
 ![](https://i.imgur.com/GKeioVb.png)
