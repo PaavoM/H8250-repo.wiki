@@ -64,7 +64,7 @@ määrittelemällä muutama [profiilikuvaus.](profiilit)
 | ID | Vaatimuksen kuvaus | Osa-alue | Kuka vastaa? |
 | :-:|:-:|:-:|:-:|  
 | REQ001 | Sivu on kevyt | Käytettävyys | Ohjelmoija | 
-| REQ004 | Vaste-aika | Käytettävyys | Ohjelmoija |
+| REQ002 | Vaste-aika | Käytettävyys | Ohjelmoija |
 
 ### Luotettavuus?
 | ID | Vaatimuksen kuvaus | Osa-alue | Kuka vastaa? |
@@ -80,7 +80,7 @@ määrittelemällä muutama [profiilikuvaus.](profiilit)
 | ID | Vaatimuksen kuvaus | Osa-alue | Kuka vastaa? |
 | :-:|:-:|:-:|:-:|  
 | REQ001 | Moni-alustatuki | Käytettävyys | Ohjelmoija |
-| REQ001 | Dynaaminen rakenne | Käytettävyys | Ohjelmoija | 
+| REQ002 | Dynaaminen rakenne | Käytettävyys | Ohjelmoija | 
 
 ## Palvelu MockUp-prototyyppi
 ## Tärkeimmät tunnistetut ominaisuudet (Features)
