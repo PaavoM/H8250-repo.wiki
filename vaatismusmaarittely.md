@@ -44,8 +44,6 @@ määrittelemällä muutama [profiilikuvaus.](profiilit)
 
 ![](https://i.imgur.com/GKeioVb.png)
 
-## Tuotteen yleisiä vaatimuksia ja rajoituksia (General Requirements and restrictions)
-
 ## Yleiset käyttötapaukset (General Use Cases)
 ## Palveluun liittyvät toiminnalliset vaatimukset (Functional Requirements)
 | ID | Vaatimuksen kuvaus | Osa-alue | Kuka vastaa? |
@@ -58,17 +56,32 @@ määrittelemällä muutama [profiilikuvaus.](profiilit)
 | REQ006 | Palvelu lähettää uniikit "kutsulinkit" opettajille | Käytettävyys | ohmelmoija | 
 | REQ007 | Palvelu lähettää uniikit "kutsulinkit" työn tilaajalle| Käytettävyys | ohmelmoija | 
 | REQ008 | Palvelu lähettää uniikit "kutsulinkit" vertaiselle | Käytett | ohmelmoija | 
-| REQ008 | Linkit poistuvat käytöstä kun arvostelu on valmis | Käytett | ohmelmoija |
-| REQ008 | Arviointiprosessin valmistuttua ilmoitukset lähetetään kaikille osapuolille | Käytett | ohmelmoija | 
+| REQ009 | Linkit poistuvat käytöstä kun arvostelu on valmis | Käytett | ohmelmoija |
+| REQ010 | Arviointiprosessin valmistuttua ilmoitukset lähetetään kaikille osapuolille | Käytett | ohmelmoija | 
 
 ## Palveluun liittyvät ei-toiminnalliset vaatimukset (Non Functional Requirements)
 ### Suorituskyky? (Performance)
+| ID | Vaatimuksen kuvaus | Osa-alue | Kuka vastaa? |
+| :-:|:-:|:-:|:-:|  
+| REQ001 | Sivu on kevyt | Käytettävyys | Ohmeljoija | 
 | REQ004 | Vaste-aika | Käytettävyys | Ohmeljoija |
 
 ### Luotettavuus?
+| ID | Vaatimuksen kuvaus | Osa-alue | Kuka vastaa? |
+| :-:|:-:|:-:|:-:|  
+| REQ001 | Tietokanta on varmuuskopioitu| Luetettavuus | Ylläpitäjä | 
+| REQ002 | Ei mainoksia | Luetettavuus | Ohmeljoija | 
 ### Tietoturva?
+| ID | Vaatimuksen kuvaus | Osa-alue | Kuka vastaa? |
+| :-:|:-:|:-:|:-:|  
+| REQ001 |  | Tietoturva | Ohmeljoija | 
+| REQ002 | | Tietoturva | Ohmeljoija | 
 ### Käytettävyys
-| REQ001 | Moni-alustatuki | Käytettävyys | ohmelmoija | 
+| ID | Vaatimuksen kuvaus | Osa-alue | Kuka vastaa? |
+| :-:|:-:|:-:|:-:|  
+| REQ001 | Moni-alustatuki | Käytettävyys | ohmelmoija |
+| REQ001 | Dynaaminen rakenne | Käytettävyys | ohmelmoija | 
+
 ## Palvelu MockUp-prototyyppi
 ## Tärkeimmät tunnistetut ominaisuudet (Features)
 ## Julkaisun suunnitelma
