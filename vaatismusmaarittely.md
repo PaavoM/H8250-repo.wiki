@@ -74,8 +74,8 @@ määrittelemällä muutama [profiilikuvaus.](profiilit)
 ### Tietoturva?
 | ID | Vaatimuksen kuvaus | Osa-alue | Kuka vastaa? |
 | :-:|:-:|:-:|:-:|  
-| REQ001 |  | Tietoturva | Ohmeljoija | 
-| REQ002 | | Tietoturva | Ohmeljoija | 
+| REQ001 | HTTPS salaus | Tietoturva | Ohjelmoija  | 
+| REQ002 | "jako-linkit" uniikkeja ja tarpeeksi bittejä arvailun välttämiseksi | Tietoturva | Ohjelmoija | 
 ### Käytettävyys
 | ID | Vaatimuksen kuvaus | Osa-alue | Kuka vastaa? |
 | :-:|:-:|:-:|:-:|  
