@@ -1,21 +1,21 @@
-##Asiakastyyppi1
-![](http://i.imgur.com/AxnYE4h.jpg)
+##Opiskelija1
 
-##Asiakastyyppi2
+![](http://i.imgur.com/4utzGaz.jpg)
+##Opiskelija2
 asdasdas
-![](http://i.imgur.com/LZbmLP1.jpg)
-##Asiakastyyppi3
+![](http://i.imgur.com/eKB8Rwu.jpg)
+##Opiskelija3
 asdasd
-![](http://i.imgur.com/Lkc61B3.jpg)
+![](http://i.imgur.com/Y63qteW.jpg)
 ##Ohjaaja1
 asdasd
-![](https://cdn.pixabay.com/photo/2014/07/27/15/36/teacher-403004_960_720.png)
+![](http://i.imgur.com/Yl5dgzQ.jpg)
 ##Koulutusvastaava
 asdasd
-![](http://i.imgur.com/TCOL1pe.jpg)
+![](http://i.imgur.com/yMwJZSV.jpg)
 ##Työn tilaaja
 asdasd
-![](http://i.imgur.com/Okegar7.jpg)
+![](http://i.imgur.com/Ob38lOd.jpg)
 ##crackeri pirulainen prkl
 asdasda
-![](http://i.imgur.com/4YvtsDm.jpg)
+![](http://i.imgur.com/h1r7SeI.jpg)
