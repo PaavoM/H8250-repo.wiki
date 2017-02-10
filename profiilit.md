@@ -2,7 +2,7 @@
 Mari on tunnollinen opiskelija ja tekee kaiken ajallaan.
 ![](http://i.imgur.com/4utzGaz.jpg)
 ##Opiskelija2
-Meri lähetää opparin myöhässä
+Meri lähettää opparin myöhässä.
 ![](http://i.imgur.com/eKB8Rwu.jpg)
 ##Opiskelija3
 Samu ei osaa käyttää tietokonetta
