@@ -48,7 +48,8 @@ määrittelemällä muutama [profiilikuvaus.](profiilit)
 
 ## Yleiset käyttötapaukset (General Use Cases)
 ## Palveluun liittyvät toiminnalliset vaatimukset (Functional Requirements)
-
+| ID | Vaatimuksen kuvaus | Osa-alue | Kuka vastaa? |
+| :-:|:-:|:-:|:-:|  
 | REQ001 | Opiskelijatunnuksilla kirjautuminen | Käytettävyys | Ohmeljoija | 
 | REQ002 | Oppilas/asiakas ei voi käyttää palvelua ilman tunnuksia | Tietoturva | Ohmeljoija | 
 | REQ003 | Opettaja ei voi käyttää palvelua ilman tunnuksia | Käytettävyys | Ohmeljoija | 
