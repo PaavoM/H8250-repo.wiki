@@ -48,29 +48,29 @@ määrittelemällä muutama [profiilikuvaus.](profiilit)
 ## Palveluun liittyvät toiminnalliset vaatimukset (Functional Requirements)
 | ID | Vaatimuksen kuvaus | Osa-alue | Kuka vastaa? |
 | :-:|:-:|:-:|:-:|  
-| REQ001 | Opiskelijatunnuksilla kirjautuminen | Käytettävyys | Ohmeljoija | 
-| REQ002 | Oppilas/asiakas ei voi käyttää palvelua ilman tunnuksia | Tietoturva | Ohmeljoija | 
-| REQ003 | Opettaja ei voi käyttää palvelua ilman tunnuksia | Käytettävyys | Ohmeljoija | 
-| REQ004 | Opiskelija pystyy seuraamaan arvostelun etenemistä | Käytettävyys | ohmelmoija |
-| REQ005 | Opettaja pystyy seuraamaan arvostelun etenemistä | Käytettävyys | ohmelmoija | 
-| REQ006 | Palvelu lähettää uniikit "kutsulinkit" opettajille | Käytettävyys | ohmelmoija | 
-| REQ007 | Palvelu lähettää uniikit "kutsulinkit" työn tilaajalle| Käytettävyys | ohmelmoija | 
-| REQ008 | Palvelu lähettää uniikit "kutsulinkit" vertaiselle | Käytett | ohmelmoija | 
-| REQ009 | Linkit poistuvat käytöstä kun arvostelu on valmis | Käytett | ohmelmoija |
-| REQ010 | Arviointiprosessin valmistuttua ilmoitukset lähetetään kaikille osapuolille | Käytett | ohmelmoija | 
+| REQ001 | Opiskelijatunnuksilla kirjautuminen | Käytettävyys | Ohjelmoija | 
+| REQ002 | Oppilas/asiakas ei voi käyttää palvelua ilman tunnuksia | Tietoturva | Ohjelmoija  | 
+| REQ003 | Opettaja ei voi käyttää palvelua ilman tunnuksia | Käytettävyys | Ohjelmoija  | 
+| REQ004 | Opiskelija pystyy seuraamaan arvostelun etenemistä | Käytettävyys | Ohjelmoija  |
+| REQ005 | Opettaja pystyy seuraamaan arvostelun etenemistä | Käytettävyys | Ohjelmoija  | 
+| REQ006 | Palvelu lähettää uniikit "kutsulinkit" opettajille | Käytettävyys | Ohjelmoija | 
+| REQ007 | Palvelu lähettää uniikit "kutsulinkit" työn tilaajalle| Käytettävyys | Ohjelmoija | 
+| REQ008 | Palvelu lähettää uniikit "kutsulinkit" vertaiselle | Käytett | Ohjelmoija | 
+| REQ009 | Linkit poistuvat käytöstä kun arvostelu on valmis | Käytett | Ohjelmoija |
+| REQ010 | Arviointiprosessin valmistuttua ilmoitukset lähetetään kaikille osapuolille | Käytett | Ohjelmoija | 
 
 ## Palveluun liittyvät ei-toiminnalliset vaatimukset (Non Functional Requirements)
 ### Suorituskyky? (Performance)
 | ID | Vaatimuksen kuvaus | Osa-alue | Kuka vastaa? |
 | :-:|:-:|:-:|:-:|  
-| REQ001 | Sivu on kevyt | Käytettävyys | Ohmeljoija | 
-| REQ004 | Vaste-aika | Käytettävyys | Ohmeljoija |
+| REQ001 | Sivu on kevyt | Käytettävyys | Ohjelmoija | 
+| REQ004 | Vaste-aika | Käytettävyys | Ohjelmoija |
 
 ### Luotettavuus?
 | ID | Vaatimuksen kuvaus | Osa-alue | Kuka vastaa? |
 | :-:|:-:|:-:|:-:|  
 | REQ001 | Tietokanta on varmuuskopioitu| Luetettavuus | Ylläpitäjä | 
-| REQ002 | Ei mainoksia | Luetettavuus | Ohmeljoija | 
+| REQ002 | Ei mainoksia | Luetettavuus | Ohjelmoija | 
 ### Tietoturva?
 | ID | Vaatimuksen kuvaus | Osa-alue | Kuka vastaa? |
 | :-:|:-:|:-:|:-:|  
@@ -79,8 +79,8 @@ määrittelemällä muutama [profiilikuvaus.](profiilit)
 ### Käytettävyys
 | ID | Vaatimuksen kuvaus | Osa-alue | Kuka vastaa? |
 | :-:|:-:|:-:|:-:|  
-| REQ001 | Moni-alustatuki | Käytettävyys | ohmelmoija |
-| REQ001 | Dynaaminen rakenne | Käytettävyys | ohmelmoija | 
+| REQ001 | Moni-alustatuki | Käytettävyys | Ohjelmoija |
+| REQ001 | Dynaaminen rakenne | Käytettävyys | Ohjelmoija | 
 
 ## Palvelu MockUp-prototyyppi
 ## Tärkeimmät tunnistetut ominaisuudet (Features)
