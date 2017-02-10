@@ -48,11 +48,26 @@ määrittelemällä muutama [profiilikuvaus.](profiilit)
 
 ## Yleiset käyttötapaukset (General Use Cases)
 ## Palveluun liittyvät toiminnalliset vaatimukset (Functional Requirements)
+
+| REQ001 | Opiskelijatunnuksilla kirjautuminen | Käytettävyys | Ohmeljoija | 
+| REQ002 | Oppilas/asiakas ei voi käyttää palvelua ilman tunnuksia | Tietoturva | Ohmeljoija | 
+| REQ003 | Opettaja ei voi käyttää palvelua ilman tunnuksia | Käytettävyys | Ohmeljoija | 
+| REQ004 | Opiskelija pystyy seuraamaan arvostelun etenemistä | Käytettävyys | ohmelmoija |
+| REQ005 | Opettaja pystyy seuraamaan arvostelun etenemistä | Käytettävyys | ohmelmoija | 
+| REQ006 | Palvelu lähettää uniikit "kutsulinkit" opettajille | Käytettävyys | ohmelmoija | 
+| REQ007 | Palvelu lähettää uniikit "kutsulinkit" työn tilaajalle| Käytettävyys | ohmelmoija | 
+| REQ008 | Palvelu lähettää uniikit "kutsulinkit" vertaiselle | Käytett | ohmelmoija | 
+| REQ008 | Linkit poistuvat käytöstä kun arvostelu on valmis | Käytett | ohmelmoija |
+| REQ008 | Arviointiprosessin valmistuttua ilmoitukset lähetetään kaikille osapuolille | Käytett | ohmelmoija | 
+
 ## Palveluun liittyvät ei-toiminnalliset vaatimukset (Non Functional Requirements)
 ### Suorituskyky? (Performance)
+| REQ004 | Vaste-aika | Käytettävyys | Ohmeljoija |
+
 ### Luotettavuus?
 ### Tietoturva?
 ### Käytettävyys
+| REQ001 | Moni-alustatuki | Käytettävyys | ohmelmoija | 
 ## Palvelu MockUp-prototyyppi
 ## Tärkeimmät tunnistetut ominaisuudet (Features)
 ## Julkaisun suunnitelma
