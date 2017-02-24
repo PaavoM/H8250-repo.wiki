@@ -83,6 +83,7 @@ määrittelemällä muutama [profiilikuvaus.](profiilit)
 | REQ002 | Dynaaminen rakenne | Käytettävyys | Ohjelmoija | 
 
 ## Palvelu MockUp-prototyyppi
+[Protyyppi löytyy tästä FluidUi linkistä](https://www.fluidui.com/editor/live/preview/p_zlPwLB8QTBFn8QmUKDEK7OuSxVKzJl7p.1487929414716)
 ## Tärkeimmät tunnistetut ominaisuudet (Features)
 ## Julkaisun suunnitelma
 # Palvelun/ohjelmiston arkkitehtuuri 
