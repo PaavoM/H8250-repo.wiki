@@ -45,6 +45,8 @@ määrittelemällä muutama [profiilikuvaus.](profiilit)
 ![](https://i.imgur.com/GKeioVb.png)
 
 ## Yleiset käyttötapaukset (General Use Cases)
+![Use Case 1](http://i.imgur.com/AwKi6RD.jpg)
+![Use Case 1](http://i.imgur.com/8KFJ5ch.jpg)
 ## Palveluun liittyvät toiminnalliset vaatimukset (Functional Requirements)
 | ID | Vaatimuksen kuvaus | Osa-alue | Kuka vastaa? |
 | :-:|:-:|:-:|:-:|  
