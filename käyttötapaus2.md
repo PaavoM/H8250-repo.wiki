@@ -5,7 +5,7 @@ Opiskelijalla on muutama eri toiminto käytettävissä palvelussa. Tärkein niis
 sekä yhteydenpito opettajiin ja ohjaajiin.
 
 ## Kuva
-
+![usecase2](http://i.imgur.com/5aFUlDJ.jpg)
 ###Laatija	Paavo Manninen.
 
   * 10.30.2017 / 1.0
