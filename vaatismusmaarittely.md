@@ -49,8 +49,8 @@ määrittelemällä muutama [profiilikuvaus.](profiilit)
 ![Use Case 2](http://i.imgur.com/8KFJ5ch.jpg)
 | Käyttötapaus | | | 
 |:-:|:-:|:-:|
-|Käyttötapaus1| [?](käyttötapaus1)| 
-|Käyttötapaus2| [?](käyttötapaus2)|
+| Käyttötapaus1 | [asdasd](käyttötapaus1) | 
+| Käyttötapaus2 | [aasdd](käyttötapaus2) |
 
 ## Palveluun liittyvät toiminnalliset vaatimukset (Functional Requirements)
 | ID | Vaatimuksen kuvaus | Osa-alue | Kuka vastaa? |
