@@ -45,11 +45,12 @@ määrittelemällä muutama [profiilikuvaus.](profiilit)
 ![](https://i.imgur.com/GKeioVb.png)
 ##Käyttötapaukset
 * Palvelun kannalta tärkeät käyttötapaukset yhteiskuvassa (Use Case Diagram)
-
+![Use Case 1](http://i.imgur.com/AwKi6RD.jpg)
+![Use Case 2](http://i.imgur.com/8KFJ5ch.jpg)
 | Käyttötapaus | | | 
 |:-:|:-:|:-:|
-| [Rekisteröityminen](käyttötapaus1) | | |
-| [Salasanan vaihto](käyttötapaus2) | | |
+|Käyttötapaus1| [?](käyttötapaus1)| |
+|Käyttötapaus2| [?](käyttötapaus2)| |
 
 ## Palveluun liittyvät toiminnalliset vaatimukset (Functional Requirements)
 | ID | Vaatimuksen kuvaus | Osa-alue | Kuka vastaa? |
