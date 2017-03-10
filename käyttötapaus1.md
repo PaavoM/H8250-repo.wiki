@@ -9,51 +9,37 @@ sekä yhteydenpito opettajiin ja ohjaajiin.
 ###Laatija	Paavo Manninen.
 
   * 10.30.2017 / 1.0
-  * Oppilaan palvelun käyttö kokonaisuudessaan.
+  * Tunnusten luominen
 
 	
 ### Käyttäjäroolit
 
-  * rooli 1	esim. käsittelijä	Luku- ja kirjoitusoikeudet
-  * rooli 2	esim. toinen järjestelmä	Luku- ja kirjoitusoikeudet
-  * rooli 3	esim. pääkäyttäjä	Kaikki oikeudet
+  * Opiskelija	Kaikki oikeudet
+  * Opettaja	Kaikki oikeudet
+  * Ylläpitäjä	Kaikki oikeudet
 
-### Esitiedot/ehdot	
-
-  * Kuvataan käyttötapauksen esiehdot, kuten esim. mitä järjestelmä tietää, mitä tietoja järjestelmä tarvitsee, mitä pitää olla tehtynä, mitä käyttötapaus olettaa, missä tilassa järjestelmä on, jotta käyttötapaus voidaan suorittaa. 	
-  * Esim. Käsittelijä on kirjautunut järjestelmään omilla tunnuksillaan. Käsittelijä on syöttänyt asiakasnumeron järjestelmään. Järjestelmä on hakenut asiakkaan tiedot asiakastietokannasta ja avannut ne käsittelijälle.
-
+### Esitiedot/ehdot
+  * Tietokanta ja palvelu toiminnassa.	
+  * Käyttäjälla ei ole tunnuksia ja on painanut kirjautumissivustolla "luo tunnukset" linkkiä ja siirtynyt tunnusten luomissivulle.
+ 
 ### Käyttötapauksen kuvaus
 
-  * 1	Esim. Käsittelijä syöttää ja tallentaa asiakkaan uudet osoitetiedot järjestelmään.
-  * 2	Esim. Järjestelmä tarkistaa osoitetietojen oikeellisuuden (muodollinen tarkistus).
-  * 3	Esim.Järjestelmä hakee yleisrekisterijärjestelmästä (esim VTJ) asiakkaan osoitetiedot. Järjestelmä vertailee osoitetietoja.
-(P1)
-  * 4	Esim. Järjestelmä tallentaa hyväksytyt osoitetiedot kantaan ja ilmoittaa käyttäjälle tietojen tallennuksen onnistumisesta.
-  * 5	
+  * Käyttäjä syöttää sähköpostin ja salasanan, jotka tallennetaan tietokantaan(P1)(P2).
+  * Tietokanta ohjaa tiedon servereille, jotka lähettävät tilinvarmistusviestin sähköpostiin.
+  * Kun tili on varmistettu, siitä jää tietokantaan merkintä.(P3)
+  * Tunnukset ovat toiminnassa ja valmiina käyttöä varten.
 
 ### Poikkeukset
- 
-   * P1	
-
-Esim. P1 Järjestelmä ilmoittaa käyttäjälle, että tiedoissa on eroja. Järjestelmä näyttää käyttäjän syöttämät ja yleisrekisterijärjestelmästä saadut tiedot rinnakkain käsittelijän ruudulla.
-HUOM! Poikkeukset numeroidaan ja kukin sijoitetaan omaan ”lokeroon” ”, jotta niihin voidaan viitata tekstikuvauksesta.(Esim. P1) 
-Poikkeukseen kirjoitetaan vain poikkeus, ei tilannetta/käsittelysääntöä, joka johtaa poikkeukseen, ne on kirjoitettu tekstikuvaukseen tai tarvittaessa käsittelysääntöön. 
-
-Oletusarvoisesti käyttötapauksen suoritus keskeytyy poikkeukseen. Jos ei, siitä on mainittava.
-
-  * P2	
+  * P1 = Samalle sähköpostille ei voi luoda kuin yhdet tunnukset.
+  * P2 = Salasanan on oltava vähintään 4 merkkiä
+  * P3 = Tili on varmistettava seitsemän (7) päivän kuluessa, tai tili poistuu toiminnasta.
 	
 ### Lopputulos	
 
-Kuvataan mikä on käyttötapauksen lopputulos. Esim. Asiakkaan tietoja on päivitetty. Tiedot on tallennettu tietokantaan. Asiakkaalle on lähetetty vahvistus tietojen päivittämisestä.
-Muut vaatimukset v1	Kuvataan mitä muita vaatimuksia käyttötapaukselle asetetaan toiminnallisten vaatimusten lisäksi.
-Esim. Asiakastietojen haku perustietorekisteristä ei saa kestää yli 25sek.
-v2	
-v3	
+Käyttäjän luomat tunnukset on tallennettu tietokantaan ja niitä pystyy käyttämään kirjautumiseen. Asiaka
 
-### Käyttötiheys	Kuvataan, kuinka usein käyttötapausta suoritetaan..
+### Käyttötiheys
 
-Esim. Muutoksia tehdään n.100/päivässä
+Tunnuksia luodaan muutamia päivittäin. Käytön 
 
 ### Muuta	Kuvataan muita käyttötapaukseen liittyviä oleellisia tietoja, kuten avoimia asioita, viittauksia käytettäviin koodistoihin jne.
