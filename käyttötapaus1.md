@@ -6,8 +6,6 @@ sekä yhteydenpito opettajiin ja ohjaajiin.
 
 ## Kuva
 
-![Use Case 1](http://i.imgur.com/AwKi6RD.jpg)
-![Use Case 2](http://i.imgur.com/8KFJ5ch.jpg)
 ###Laatija	Paavo Manninen.
 
   * 10.30.2017 / 1.0
