@@ -42,8 +42,6 @@ Arvosteluja merkitsevät opiskelija, ohjaajat, vertainen, tilaaja sekä koulutus
 
 Opinnäytetyö on arvosteltu kokonaisuudessaan ja se on valmis jatkotoimenpiteitä varten.
 
-### Käyttötiheys	Kuvataan, kuinka usein käyttötapausta suoritetaan..
+### Käyttötiheys
 
-Esim. Muutoksia tehdään n.100/päivässä
-
-### Muuta	Kuvataan muita käyttötapaukseen liittyviä oleellisia tietoja, kuten avoimia asioita, viittauksia käytettäviin koodistoihin jne.
+Käyttö suurta opparien palauttamisen jälkeen.
