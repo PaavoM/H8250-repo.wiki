@@ -44,7 +44,8 @@ määrittelemällä muutama [profiilikuvaus.](profiilit)
 
 ![](https://i.imgur.com/GKeioVb.png)
 ##Käyttötapaukset
-
+[käyttötapaus1](käyttötapaus1)
+[Käyttötapaus2](käyttötapaus2)
 ## Palveluun liittyvät toiminnalliset vaatimukset (Functional Requirements)
 | ID | Vaatimuksen kuvaus | Osa-alue | Kuka vastaa? |
 | :-:|:-:|:-:|:-:|  
