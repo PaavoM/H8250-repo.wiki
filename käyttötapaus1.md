@@ -1,4 +1,3 @@
-## Yleiset käyttötapaukset (General Use Cases)
 ## Käyttötapaukset opiskelijan näkökulmasta
 
 Opiskelijalla on muutama eri toiminto käytettävissä palvelussa. Tärkein niistä on opinnäytetyön lataaminen palveluun
@@ -36,10 +35,9 @@ sekä yhteydenpito opettajiin ja ohjaajiin.
 	
 ### Lopputulos	
 
-Käyttäjän luomat tunnukset on tallennettu tietokantaan ja niitä pystyy käyttämään kirjautumiseen. Asiaka
+Käyttäjän luomat tunnukset on tallennettu tietokantaan ja niitä pystyy käyttämään kirjautumiseen. Asiakkaalle on lähetetty varmistusviesti tunnuksien luomisesta asiakaspalvelun yhteystietojen kera.
 
 ### Käyttötiheys
 
-Tunnuksia luodaan muutamia päivittäin. Käytön 
+Tunnuksia luodaan muutamia päivittäin. Tunnuksia luodaan eniten keväisin ja syksyisin.
 
-### Muuta	Kuvataan muita käyttötapaukseen liittyviä oleellisia tietoja, kuten avoimia asioita, viittauksia käytettäviin koodistoihin jne.
