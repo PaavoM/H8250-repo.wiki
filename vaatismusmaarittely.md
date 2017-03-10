@@ -50,8 +50,8 @@ määrittelemällä muutama [profiilikuvaus.](profiilit)
 
 | Käyttötapaus | Nimi | 
 |:-:|:-:|
-| Käyttötapaus1 | [asdasd](käyttötapaus1) | 
-| Käyttötapaus2 | [aasdd](käyttötapaus2) |
+| Käyttötapaus1 | [Tunnusten luominen](käyttötapaus1) | 
+| Käyttötapaus2 | [Arvostelun merkitseminen](käyttötapaus2) |
 
 ## Palveluun liittyvät toiminnalliset vaatimukset (Functional Requirements)
 | ID | Vaatimuksen kuvaus | Osa-alue | Kuka vastaa? |
