@@ -47,8 +47,8 @@ määrittelemällä muutama [profiilikuvaus.](profiilit)
 * Palvelun kannalta tärkeät käyttötapaukset yhteiskuvassa (Use Case Diagram)
 ![Use Case 1](http://i.imgur.com/AwKi6RD.jpg)
 ![Use Case 2](http://i.imgur.com/8KFJ5ch.jpg)
-| Käyttötapaus | | | 
-|:-:|:-:|:-:|
+| Käyttötapaus | | 
+|:-:|:-:|
 | Käyttötapaus1 | [asdasd](käyttötapaus1) | 
 | Käyttötapaus2 | [aasdd](käyttötapaus2) |
 
