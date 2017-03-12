@@ -43,6 +43,8 @@ määrittelemällä muutama [profiilikuvaus.](profiilit)
 ## Asiakaspolku (Customer Journey)
 
 ![](https://i.imgur.com/GKeioVb.png)
+### Tarttumapinta
+![](http://i.imgur.com/1aSgc2W.jpg)
 ##Käyttötapaukset
 * Palvelun kannalta tärkeät käyttötapaukset yhteiskuvassa (Use Case Diagram)
 ![Use Case 1](http://i.imgur.com/AwKi6RD.jpg)
