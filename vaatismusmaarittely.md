@@ -99,7 +99,8 @@ määrittelemällä muutama [profiilikuvaus.](profiilit)
 ## Tärkeimmät tunnistetut ominaisuudet (Features)
 
 [eka](ominaisuus1)
-[toka](omionaisuus
+[toka](ominaisuus2)
+[kolmas](ominaisuus3)
 
 ## Julkaisun suunnitelma
 # Palvelun/ohjelmiston arkkitehtuuri 
