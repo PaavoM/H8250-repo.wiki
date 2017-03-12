@@ -98,8 +98,11 @@ määrittelemällä muutama [profiilikuvaus.](profiilit)
 
 ## Tärkeimmät tunnistetut ominaisuudet (Features)
 (Ominaisuus1)[ominaisuus1]
+
 (Ominaisuus2)[ominaisuus2]
+
 (Ominaisuus3)[ominaisuus3]
+
 ## Julkaisun suunnitelma
 # Palvelun/ohjelmiston arkkitehtuuri 
 ## Yleinen sijoittelunäkymä (Deployment diagram )
