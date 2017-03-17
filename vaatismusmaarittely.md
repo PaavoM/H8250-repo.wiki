@@ -37,7 +37,7 @@ Opiskelija aka asiakas on kovalla työllä yhdessä ohjaajien ja opinnäytetyön
 
 ![](https://i.imgur.com/AMCkmG5.png)
 
-###Profiilikuvaukset
+### Profiilikuvaukset
 Järjestelmää tulee käyttämään erilaisia ihmisiä. Sovelluksen monenlaiseen käyttöön on hyvä varautua
 määrittelemällä muutama [profiilikuvaus.](profiilit)
 ## Asiakaspolku (Customer Journey)
@@ -46,7 +46,7 @@ määrittelemällä muutama [profiilikuvaus.](profiilit)
 ### Tarttumapinta
 ![](http://i.imgur.com/1aSgc2W.jpg)
 
-##Käyttötapaukset
+## Käyttötapaukset
 
 * Palvelun kannalta tärkeät käyttötapaukset yhteiskuvassa (Use Case Diagram)
 ![Use Case 1](http://i.imgur.com/AwKi6RD.jpg)
