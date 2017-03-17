@@ -45,7 +45,9 @@ määrittelemällä muutama [profiilikuvaus.](profiilit)
 ![](https://i.imgur.com/GKeioVb.png)
 ### Tarttumapinta
 ![](http://i.imgur.com/1aSgc2W.jpg)
+
 ##Käyttötapaukset
+
 * Palvelun kannalta tärkeät käyttötapaukset yhteiskuvassa (Use Case Diagram)
 ![Use Case 1](http://i.imgur.com/AwKi6RD.jpg)
 ![Use Case 2](http://i.imgur.com/8KFJ5ch.jpg)
