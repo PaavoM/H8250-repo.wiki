@@ -1,7 +1,6 @@
-## Käyttötapaukset opiskelijan näkökulmasta
+## Tunnusten luominen
 
-Opiskelijalla on muutama eri toiminto käytettävissä palvelussa. Tärkein niistä on opinnäytetyön lataaminen palveluun
-sekä yhteydenpito opettajiin ja ohjaajiin.
+Opiskelijalla on muutama eri toiminto käytettävissä palvelussa. Ensin kuitenkin tarvitaan tunnukset.
 
 ## Kuva
 ![usecase1](http://i.imgur.com/IU3KToz.jpg)
