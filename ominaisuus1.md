@@ -38,8 +38,9 @@ Oppilas lataa opinnäytetyönsä palveluun. Jokainen arvostelija voi tarkastella
 
 | Testi  | Testin lähde  | Kuka vastaa  |
 |:-: | :-:|:-:|
-| [Testitapaus 1](testitapaus1)  | -  |  |
-| [Testitapaus 2](testitapaus2)  | - |  |
+| [Testitapaus 1](testitapaus1)  | -  | Paavo |
+| [Testitapaus 2](testitapaus2)  | - | Paavo |
+| [Testitapaus 3](testitapaus3)  | - | Paavo |
 
 
 ###  Aikataulu
