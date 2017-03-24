@@ -1,49 +1,38 @@
-### Testitapaus ID  : TCID1234
+### Testitapaus ID  : TCID0002
 
-  * Testitapauksen suunnittelija: xxxx
-  * Testitapauksen hyväksyjä: xx
-  * Luontipvm : 26.0x.20xx
+  * Testitapauksen suunnittelija: Paavo Manninen
+  * Testitapauksen hyväksyjä: Paavo manninen
+  * Luontipvm : 24.03.2017
 
 ### Päivityshistoria
 
-* versio 0.1 - 26.0x.20xx - Narsuman - testitapaus luotu
+* versio 0.1 - 24.03.2017 - Paavo - testitapaus luotu
 
 ### Testitapauksen kuvaus
 
-Mitä pyritään tarkistamaan/testaamaan?
-
-### Lähde testille
-
-Minkä pohjalta testi on suunniteltu?
-
-* vaatimus,ominaisuus,
+Testataan ettei palveluun voida ladata liian suuria tiedostoja. Tiedoston maksimikoko on 100Mt.
 
 ### Alkutilanne (Pre-state): 
 
-* Mitä pitää olla valmiina ennen testin suorittamista?
+* Palvelu toiminnassa
+* Pääsy palveluun (tunnukset)
 
 ### Testiaskeleet (Test Steps)
 
 
 Askel ja odotettu tulos
 
- 1. Step 
- 1. Step 
- 1. Step 
- 1. Step 
- 1. Step 
- 1. Step 
- 1. Step 
- 1. Step 
+ 1. Lataa palveluun tiedosto, jonka koko on alle 100Mt - pass?
+ 2. Lataa palveluun tiedosto, jonka koko on yli 100Mt - error?
  
 ### Huomioitava testin aikana
 
-* Huomio 1
+* Käytä .pdf muodossa olevia tiedostoja.
 
 ### Testin lopputilanne (End-State)
 
+Palvelu hyväksyi alle 100Mt kokoiset tiedostot ja hylkäsi suuremmat.
 
 ### Testin "tuomio"/tulos (Pass/Fail Criteria):
 
-* PASS: 
-* FAIL: 
+* PASS
