@@ -4,7 +4,8 @@ Opiskelijalla on muutama eri toiminto käytettävissä palvelussa. Ensin kuitenk
 
 ## Kuva
 ![usecase1](http://i.imgur.com/IU3KToz.jpg)
-###Laatija	Paavo Manninen.
+
+###Laatija Paavo Manninen
 
   * 10.30.2017 / 1.0
   * Tunnusten luominen
