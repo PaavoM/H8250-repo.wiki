@@ -1,49 +1,41 @@
 ### Testitapaus ID  : TCID1234
 
-  * Testitapauksen suunnittelija: xxxx
-  * Testitapauksen hyväksyjä: xx
-  * Luontipvm : 26.0x.20xx
+  * Testitapauksen suunnittelija: 0003
+  * Testitapauksen hyväksyjä: Paavo
+  * Luontipvm : 24.03.2017
 
 ### Päivityshistoria
 
-* versio 0.1 - 26.0x.20xx - Narsuman - testitapaus luotu
+* versio 0.1 - 24.03.2017 - Paavo - testitapaus luotu
 
 ### Testitapauksen kuvaus
 
-Mitä pyritään tarkistamaan/testaamaan?
+Testataan voiko käyttäjä ladata tiedoston pudottamalla sen palveluun.
 
 ### Lähde testille
 
-Minkä pohjalta testi on suunniteltu?
-
-* vaatimus,ominaisuus,
+Ominaisuus 1
 
 ### Alkutilanne (Pre-state): 
 
-* Mitä pitää olla valmiina ennen testin suorittamista?
+* Palvelu toiminnassa
+* Pääsy palveluun (tunnukset)
 
 ### Testiaskeleet (Test Steps)
 
 
 Askel ja odotettu tulos
 
- 1. Step 
- 1. Step 
- 1. Step 
- 1. Step 
- 1. Step 
- 1. Step 
- 1. Step 
- 1. Step 
- 
+ 1. Yritä ladata tiedostoa palveluun "drop-in" taktiikalla - pass?
+
 ### Huomioitava testin aikana
 
-* Huomio 1
+* Huomio 1 - käytä .pfd muotoisia tiedostoja
 
 ### Testin lopputilanne (End-State)
 
+Tiedoston pystyi pudottamaan palveluun.
 
 ### Testin "tuomio"/tulos (Pass/Fail Criteria):
 
-* PASS: 
-* FAIL: 
+* PASS
