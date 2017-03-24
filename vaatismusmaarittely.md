@@ -12,10 +12,6 @@
 * [Yleiset ei-toiminnalliset vaatimukset](https://github.com/PaavoM/H8250-repo/wiki/vaatismusmaarittely#palveluun-liittyv%C3%A4t-ei-toiminnalliset-vaatimukset-non-functional-requirements)
 * [Palvelu MockUp](https://github.com/PaavoM/H8250-repo/wiki/vaatismusmaarittely#palvelu-mockup-prototyyppi)
 * [Tärkeimmät ominaisuudet](https://github.com/PaavoM/H8250-repo/wiki/vaatismusmaarittely#t%C3%A4rkeimm%C3%A4t-tunnistetut-ominaisuudet-features)
-* [Julkaisun suunnitelma]()
-* [Palvelun/ohjelmiston arkkitehtuuri]()
-* [Testaus ja laadunvarmistus]()
-* [Lähteet]()
 
 ## Johdatus
 
