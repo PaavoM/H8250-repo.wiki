@@ -103,14 +103,3 @@ määrittelemällä muutama [profiilikuvaus.](profiilit)
 [eka](ominaisuus1)
 [toka](ominaisuus2)
 [kolmas](ominaisuus3)
-
-## Julkaisun suunnitelma
-# Palvelun/ohjelmiston arkkitehtuuri 
-## Yleinen sijoittelunäkymä (Deployment diagram )
-# Arkkitehtuuriin/teknologiaan liityvät vaatimukset
-## Ylläpito (Maintenance)
-## Yleinen tietokantakuvaus (Database ER-diagram)
-# Testauksen vaatimukset (Testing requirements)
-## Testattavuus
-# Tunnistetut riskit ja testikohteet
-## Dokumentit, standardit ja lähteet
