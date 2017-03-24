@@ -96,7 +96,6 @@ määrittelemällä muutama [profiilikuvaus.](profiilit)
 
 ## Palvelu MockUp-prototyyppi
 [Protyyppi löytyy tästä FluidUi linkistä](https://www.fluidui.com/editor/live/preview/p_zlPwLB8QTBFn8QmUKDEK7OuSxVKzJl7p.1487929414716)
-## Tarttumapinta
 
 ## Tärkeimmät tunnistetut ominaisuudet (Features)
 
