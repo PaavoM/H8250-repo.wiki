@@ -38,9 +38,9 @@ Oppilas lataa opinnäytetyönsä palveluun. Jokainen arvostelija voi tarkastella
 
 | Testi  | Testin lähde  | Kuka vastaa  |
 |:-: | :-:|:-:|
-| [Testitapaus 1](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-testitapaus.md)  | Use Case 1  |  |
-| [Testitapaus 2](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-testitapaus.md)  |  |  |
-| [Testitapaus 3](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-testitapaus.md) 
+| [Testitapaus 1](testitapaus1)  | Use Case 1  |  |
+| [Testitapaus 2](testitapaus2)  | Use Case 2 |  |
+
 
 ###  Aikataulu
 
