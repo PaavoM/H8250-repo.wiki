@@ -1,49 +1,43 @@
-### Testitapaus ID  : TCID1234
+### Testitapaus ID  : TCID0005
 
-  * Testitapauksen suunnittelija: xxxx
-  * Testitapauksen hyväksyjä: xx
-  * Luontipvm : 26.0x.20xx
+  * Testitapauksen suunnittelija: Paavo
+  * Testitapauksen hyväksyjä: Paavo
+  * Luontipvm : 24.03.2017
 
 ### Päivityshistoria
 
-* versio 0.1 - 26.0x.20xx - Narsuman - testitapaus luotu
+* versio 0.1 - 26.03.2017 - Paavo - testitapaus luotu
 
 ### Testitapauksen kuvaus
 
-Mitä pyritään tarkistamaan/testaamaan?
+Kun käyttäjä on kirjautunut ulos, takaisin ei pitäisi päästä painamalla "edellinen" nappulaa.
 
 ### Lähde testille
 
-Minkä pohjalta testi on suunniteltu?
-
-* vaatimus,ominaisuus,
+Ominaisuus3
 
 ### Alkutilanne (Pre-state): 
 
-* Mitä pitää olla valmiina ennen testin suorittamista?
+* Palvelu toiminnassa
+* Pääsy palveluun(tunnukset)
+* Kirjautunut palvellun
 
 ### Testiaskeleet (Test Steps)
 
+ 1. Kirjaudu palveluun 
+ 2. Kirjaudu palvelusta ulos
+ 3. Paina "edellinen" - Ei pääse sisään?
+ 4. Vaihda selainta
+ 5. Toista
 
-Askel ja odotettu tulos
-
- 1. Step 
- 1. Step 
- 1. Step 
- 1. Step 
- 1. Step 
- 1. Step 
- 1. Step 
- 1. Step 
- 
 ### Huomioitava testin aikana
 
-* Huomio 1
+* Huomio 1 - Käytä eri selaimia
 
 ### Testin lopputilanne (End-State)
 
+Palvelusta uloskirjautminen on "lopullinen" eli ei pääse takaisin "edellistä" painamalla.
 
 ### Testin "tuomio"/tulos (Pass/Fail Criteria):
 
-* PASS: 
-* FAIL: 
+* PASS
