@@ -1,49 +1,43 @@
-### Testitapaus ID  : TCID1234
+### Testitapaus ID  : TCID0001
 
-  * Testitapauksen suunnittelija: xxxx
-  * Testitapauksen hyväksyjä: xx
-  * Luontipvm : 26.0x.20xx
+  * Testitapauksen suunnittelija: Paavo
+  * Testitapauksen hyväksyjä: paavo
+  * Luontipvm : 24.03.2017
 
 ### Päivityshistoria
 
-* versio 0.1 - 26.0x.20xx - Narsuman - testitapaus luotu
+* versio 0.1 - 24.03.2017 - Paavo - testitapaus luotu
 
 ### Testitapauksen kuvaus
 
-Mitä pyritään tarkistamaan/testaamaan?
-
-### Lähde testille
-
-Minkä pohjalta testi on suunniteltu?
-
-* vaatimus,ominaisuus,
+Testataan ettei voi syöttää liian lyhyttä salasanaa
 
 ### Alkutilanne (Pre-state): 
 
-* Mitä pitää olla valmiina ennen testin suorittamista?
+* Palvelu toiminnassa
+* Pääsy palveluun(tunnuket)
 
 ### Testiaskeleet (Test Steps)
 
 
 Askel ja odotettu tulos
 
- 1. Step 
- 1. Step 
- 1. Step 
- 1. Step 
- 1. Step 
- 1. Step 
- 1. Step 
- 1. Step 
- 
+ 1. Syötä 4 merkkiä pitkä uusi salasana - pass?
+ 2. syötä 3 merkkiä pitkä uusi salasana - error?
+ 3. syötä 2 merkkiä pitkä uusi salasana - error? 
+ 4. syötä 1 merkkiä pitkä uusi salasana - error? 
+ 5. syötä 0 merkkiä pitkä uusi salasana - error?
+ 6. syötä 17 merkkiä pitkä uusi salasana - error?
+
 ### Huomioitava testin aikana
 
-* Huomio 1
+* Huomio 1 - Salasanan maksimipituus on 16
+* Huomio 2 - Salasanan minipituus on 4
 
 ### Testin lopputilanne (End-State)
 
+Palveluun ei voi syöttää liian lyhyttä tai pitkää salasanaa
 
 ### Testin "tuomio"/tulos (Pass/Fail Criteria):
 
-* PASS: 
-* FAIL: 
+* PASS
