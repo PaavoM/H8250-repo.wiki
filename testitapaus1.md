@@ -1,4 +1,4 @@
-### Testitapaus ID  : TCID1234
+### Testitapaus ID  : TCID0001
 
   * Testitapauksen suunnittelija: Paavo Manninen
   * Testitapauksen hyväksyjä: Paavo Manninen
@@ -35,6 +35,6 @@ Askel ja odotettu tulos
 
 Palveluun ei voinut ladata kuin .pdf muotoisia tiedostoja.
 
-### Testin "tuomio"/tulos (Pass/Fail Criteria):
+### Testin "tuomio"/tulos 
 
 * PASS
