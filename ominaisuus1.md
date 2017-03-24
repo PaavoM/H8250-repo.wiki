@@ -38,8 +38,8 @@ Oppilas lataa opinnäytetyönsä palveluun. Jokainen arvostelija voi tarkastella
 
 | Testi  | Testin lähde  | Kuka vastaa  |
 |:-: | :-:|:-:|
-| [Testitapaus 1](testitapaus1)  | REQ002  |  |
-| [Testitapaus 2](testitapaus2)  | REQ002 |  |
+| [Testitapaus 1](testitapaus1)  | -  |  |
+| [Testitapaus 2](testitapaus2)  | - |  |
 
 
 ###  Aikataulu
