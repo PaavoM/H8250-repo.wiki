@@ -38,8 +38,8 @@ Oppilas lataa opinnäytetyönsä palveluun. Jokainen arvostelija voi tarkastella
 
 | Testi  | Testin lähde  | Kuka vastaa  |
 |:-: | :-:|:-:|
-| [Testitapaus 1](testitapaus1)  | Use Case 1  |  |
-| [Testitapaus 2](testitapaus2)  | Use Case 2 |  |
+| [Testitapaus 1](testitapaus1)  | [Use Case 2](käyttötapaus2)  |  |
+| [Testitapaus 2](testitapaus2)  | [Use Case 2](käyttötapaus2) |  |
 
 
 ###  Aikataulu
