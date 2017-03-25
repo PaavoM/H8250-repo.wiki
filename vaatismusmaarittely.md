@@ -71,30 +71,30 @@ määrittelemällä muutama [profiilikuvaus.](profiilit)
 ### Suorituskyky? (Performance)
 | ID | Vaatimuksen kuvaus | Osa-alue | Kuka vastaa? |
 | :-:|:-:|:-:|:-:|  
-| REQ001 | Sivu on kevyt | Käytettävyys | Ohjelmoija | 
-| REQ002 | Vaste-aika | Käytettävyys | Ohjelmoija |
+| REQ011 | Sivu on kevyt | Käytettävyys | Ohjelmoija | 
+| REQ012 | Vaste-aika | Käytettävyys | Ohjelmoija |
 
 ### Luotettavuus?
 | ID | Vaatimuksen kuvaus | Osa-alue | Kuka vastaa? |
 | :-:|:-:|:-:|:-:|  
-| REQ001 | Tietokanta on varmuuskopioitu| Luetettavuus | Ylläpitäjä | 
-| REQ002 | Ei mainoksia | Luetettavuus | Ohjelmoija | 
+| REQ013 | Tietokanta on varmuuskopioitu| Luetettavuus | Ylläpitäjä | 
+| REQ014 | Ei mainoksia | Luetettavuus | Ohjelmoija | 
 ### Tietoturva?
 | ID | Vaatimuksen kuvaus | Osa-alue | Kuka vastaa? |
 | :-:|:-:|:-:|:-:|  
-| REQ001 | HTTPS salaus | Tietoturva | Ohjelmoija  | 
-| REQ002 | "jako-linkit" uniikkeja ja tarpeeksi bittejä arvailun välttämiseksi | Tietoturva | Ohjelmoija | 
+| REQ015 | HTTPS salaus | Tietoturva | Ohjelmoija  | 
+| REQ016 | "jako-linkit" uniikkeja ja tarpeeksi bittejä arvailun välttämiseksi | Tietoturva | Ohjelmoija | 
 ### Käytettävyys
 | ID | Vaatimuksen kuvaus | Osa-alue | Kuka vastaa? |
 | :-:|:-:|:-:|:-:|  
-| REQ001 | Moni-alustatuki | Käytettävyys | Ohjelmoija |
-| REQ002 | Dynaaminen rakenne | Käytettävyys | Ohjelmoija | 
+| REQ017 | Moni-alustatuki | Käytettävyys | Ohjelmoija |
+| REQ018 | Dynaaminen rakenne | Käytettävyys | Ohjelmoija | 
 
 ## Palvelu MockUp-prototyyppi
 [Protyyppi löytyy tästä FluidUi linkistä](https://www.fluidui.com/editor/live/preview/p_zlPwLB8QTBFn8QmUKDEK7OuSxVKzJl7p.1487929414716)
 
 ## Tärkeimmät tunnistetut ominaisuudet (Features)
 
-[eka](ominaisuus1)
-[toka](ominaisuus2)
-[kolmas](ominaisuus3)
+* [Ensinmäinen ominaisuus](ominaisuus1)
+* [Toinen ominaisuus](ominaisuus2)
+* [Kolmas ominaisuus](ominaisuus3)
