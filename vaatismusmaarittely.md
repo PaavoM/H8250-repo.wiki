@@ -15,11 +15,15 @@
 
 ## Johdatus
 
+Vaatimusmäärittely on tehty apuna tenttiä varten kurssiin  TTOS0100-Ohjelmistotestaus ja suunnittelu.
+
 ### Palvelukuvaus
+
+Palvelussa on kyse Opinnäytetyön arvostelutyökalusta, joka digitalisoisi monia arvosteluprosessin vaiheita. 
 
 ### Vaatimusmäärittelytyön tilaaja
 
-Karo Sahanen / narsuman & pave
+Karo Sahanen
 
 ### Vaatimusmäärittelyn toimittaja
 
